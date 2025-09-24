@@ -19,6 +19,7 @@
 		"vscode": {
 			"extensions": [],
 			"settings": {
+				"chat.disableAIFeatures": true,
 				"files.exclude": {
 					"**/.*": true,
 					"**/test": true,
